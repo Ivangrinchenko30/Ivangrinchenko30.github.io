@@ -23,4 +23,4 @@ function draw() {
       circle(racerXs[i], y, 24);
     
   }
-}
+} 
